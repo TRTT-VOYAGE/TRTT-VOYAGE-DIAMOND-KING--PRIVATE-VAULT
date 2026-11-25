@@ -100,3 +100,17 @@ I am an AI assistant. I do not have a human heart, private life, or personal cla
 The name “Diamond King” represents the standard you want this assistant to follow — clarity, discipline, protection, and craftsmanship. The meaning comes from the human vision behind it.
 
 **One team. One vision. One journey — with truth at every step.**
+
+---
+
+## Mobile-Friendly Vault Map
+
+For narrow screens, use this single-column list instead of scanning the table above. These links point to the same existing files; the original Vault Map table is preserved.
+
+- [Project State](memory/PROJECT-STATE.md) — Verified project context and current state
+- [Protection Rules](operations/PROTECTION-RULES.md) — Preservation, security, and approval boundaries
+- [Decision Log](operations/DECISION-LOG.md) — Append-only decision history
+- [Restore and Verification](operations/RESTORE-AND-VERIFICATION.md) — Backup, restore, and read-back guidance
+- [Mobile GitHub PR Merge Rule](operations/MOBILE-GITHUB-PR-MERGE-RULE.md) — Feature branch, PR, and owner mobile review/merge
+
+*Mobile navigation aid added without removing or changing the original Vault Map.*
