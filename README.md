@@ -32,7 +32,7 @@ These roles are related but not interchangeable. This Vault does not own the OS,
 For changes in this repository, inspect the exact file first, use a dedicated feature branch, change only the authorized scope, read the file back, and open a reviewable pull request. The Owner retains final authority.
 
 - No direct assistant commits to `main`.
-- No merge without explicit Owner approval for that specific PR.
+- Scoped PRs may be merged by the assistant under the Owner's standing delegation after scope, target, required checks and mergeability are verified; stop for failed checks, conflicts or platform protections.
 - No deletion, history rewrite, visibility change, permission change, secret rotation, restore operation or bulk export under a README-only task.
 - No publishing, deployment or cross-repository copy is implied by this documentation.
 - Clearly label evidence as **PASS**, **FAIL**, **NOT TESTED**, **BLOCKED**, **WAITING FOR OWNER** or **PLANNED**.
@@ -81,7 +81,7 @@ Planned folders are created only when a real record belongs there.
 4. Make changes on a dedicated feature branch; do not commit assistant work directly to `main`.
 5. Read every changed file back from the exact branch after saving.
 6. Open a PR with a clear summary and verification notes.
-7. The repository owner controls the final merge in the GitHub mobile app unless they explicitly authorize a specific alternative.
+7. The assistant may merge scoped PRs under the Owner's standing delegation when all required gates pass; the owner retains final authority over high-impact production, security and destructive actions.
 8. Never store passwords, private keys, API tokens, recovery codes, or other secrets in this repository.
 9. Do not claim a backup, test, deployment, publication, or merge succeeded without direct evidence.
 10. Keep private operational details in this private repository; publish only reviewed, appropriate material in the public repository.
@@ -152,6 +152,16 @@ For narrow screens, use this single-column list instead of scanning the table ab
 *Mobile navigation aid added without removing or changing the original Vault Map.*
 
 ---
+
+## T-4 recovery and cross-platform boundaries
+
+This repository remains **private**. DR-DK SOVEREIGN AI OS coordinates governance, but private vault content must never be copied into public repositories, public READMEs, public showroom pages, Blogger posts or public deployment artifacts.
+
+- Keep credentials, tokens and recovery codes out of source files, commits, issues and logs. Use provider-managed secret storage and least-privilege access.
+- A GitLab backup is valid only when the mirror is private, current commit parity is verified, access is restricted and recovery has been tested. Current mirror status: **NOT VERIFIED**.
+- Cloudflare and Vercel may host public application surfaces, never private vault records or secrets.
+- Use feature branches and PRs for documentation changes. The assistant may merge a scoped PR under the Owner's standing delegation after verifying scope, target, required checks and mergeability; stop when platform protection or a failed check requires owner action.
+- Do not claim recovery readiness from the existence of a second repository alone. Record restore test date, source commit, destination commit, files checked and outcome.
 
 ## Recovery readiness checklist
 
