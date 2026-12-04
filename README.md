@@ -150,3 +150,33 @@ For narrow screens, use this single-column list instead of scanning the table ab
 - [Mobile GitHub PR Merge Rule](operations/MOBILE-GITHUB-PR-MERGE-RULE.md) — Feature branch, PR, and owner mobile review/merge
 
 *Mobile navigation aid added without removing or changing the original Vault Map.*
+
+---
+
+## Recovery readiness checklist
+
+A recovery plan is useful only when its steps are documented and a restore has been tested. For each backup set, record the source, capture date, destination, access owner, integrity check, restore procedure, last restore-test date and result. Never place the secret needed to unlock a backup beside the backup itself.
+
+Before declaring recovery ready:
+- Confirm that the backup exists and is accessible to the authorized owner.
+- Verify integrity using an appropriate checksum or platform-provided evidence.
+- Restore into a safe, isolated location—not over the live source.
+- Compare restored files or records with the expected inventory.
+- Record gaps, excluded files, tool/version requirements and test results.
+- Keep the next restore-test date visible; an untested backup is not a proven recovery path.
+
+## Minimal continuity record template
+
+For each significant handoff, capture only what is needed:
+
+| Field | Record |
+|---|---|
+| Date | Session or event date |
+| Project | Exact repository or product name |
+| Decision | Owner instruction or approved decision |
+| Scope | Allowed and excluded paths/actions |
+| Evidence | Branch, commit, PR, test and read-back references |
+| Status | PASS, FAIL, NOT TESTED, BLOCKED or WAITING FOR OWNER |
+| Next step | One concrete action or owner decision |
+
+Avoid copying full chat transcripts or unnecessary personal details into the Vault. Summarize decisions and retain links to the original source only when appropriate and safe.
