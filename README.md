@@ -190,3 +190,8 @@ For each significant handoff, capture only what is needed:
 | Next step | One concrete action or owner decision |
 
 Avoid copying full chat transcripts or unnecessary personal details into the Vault. Summarize decisions and retain links to the original source only when appropriate and safe.
+
+
+## DR-DK SOVEREIGN AI OS 👑💎
+
+This repository is part of the governed TRTT Voyage ecosystem. The central governance, architecture, repository registry and cross-repository operating rules are maintained in [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS). This link does not imply shared deployment, credentials, databases or automatic cross-repository execution.
