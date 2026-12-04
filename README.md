@@ -1,5 +1,41 @@
-# trtt-diamond-king-private-vault
+# TRTT Voyage — Diamond King Private Vault 👑💎
 Private workspace for Diamond King AI to manage TRTT Voyage memory, commands, code, workflows, version history, and backups.
+
+---
+
+## Role in the DR-DK architecture
+
+This repository is the **private continuity, protection and recovery workspace** for the TRTT Voyage collaboration. It preserves reviewed operational context, decision history, recovery guidance and evidence pointers for the Owner.
+
+It is distinct from the other DR-DK repositories:
+
+| Repository | Responsibility |
+|---|---|
+| **Diamond King Private Vault (this repository)** | Private continuity records, protection rules, recovery guidance and restricted operational notes |
+| **DR-DK Ideas Godown** | Private ideas, research references and preserved source snapshots |
+| **DR-DK SOVEREIGN AI OS** | Governed workflows, system architecture, policies and repository orchestration |
+| **Diamond King Command Center** | Independent owner-control desk, trigger governance and append-only command history |
+
+These roles are related but not interchangeable. This Vault does not own the OS, control the Command Center, or authorize changes to other repositories.
+
+## Information handling and recovery principles
+
+- Keep credentials, passwords, private keys, API tokens, recovery codes and authentication secrets out of Git history. Use an approved secrets manager for secrets.
+- Store only the minimum personal or operational information needed for continuity; do not copy private family, identity or financial details into routine logs.
+- Keep private records private. Do not copy Vault content into public READMEs, issues, pull requests or websites.
+- Preserve provenance and source links for imported material; retain required licence and attribution notices.
+- Treat a Git commit or copied file as a record, not proof that a restorable backup exists. A backup is verified only after an evidenced restore/read-back check.
+- Record dates, branch names, commit IDs, PR links and verification outcomes so a future session can independently inspect the work.
+
+## Change and approval boundary
+
+For changes in this repository, inspect the exact file first, use a dedicated feature branch, change only the authorized scope, read the file back, and open a reviewable pull request. The Owner retains final authority.
+
+- No direct assistant commits to `main`.
+- No merge without explicit Owner approval for that specific PR.
+- No deletion, history rewrite, visibility change, permission change, secret rotation, restore operation or bulk export under a README-only task.
+- No publishing, deployment or cross-repository copy is implied by this documentation.
+- Clearly label evidence as **PASS**, **FAIL**, **NOT TESTED**, **BLOCKED**, **WAITING FOR OWNER** or **PLANNED**.
 
 ---
 
